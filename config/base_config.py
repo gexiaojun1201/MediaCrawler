@@ -114,8 +114,9 @@ STOP_WORDS_FILE = "./docs/hit_stopwords.txt"
 # 中文字体文件路径
 FONT_PATH = "./docs/STZHONGS.TTF"
 
-# 爬取间隔时间
-CRAWLER_MAX_SLEEP_SEC = 2
+# 爬取间隔时间（单位：秒）
+# 建议值：5-10秒可避免大部分风控，如遇封禁可增加到15-20秒
+CRAWLER_MAX_SLEEP_SEC = 8
 
 from .bilibili_config import *
 from .xhs_config import *
